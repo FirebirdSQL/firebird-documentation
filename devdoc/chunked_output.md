@@ -19,6 +19,7 @@ How to generate chunked output
    ./gradlew asciidocDocbook --baseName=refdocs --docId=fblangref40
    ```
 4. Generate chunked HTML from Docbook: (note: trial & error, work in progress; Bash syntax)
+   See next point (5) for PowerShell + docker syntax.
 
    When using Docker instead of Podman, the syntax is nearly identical, except remove
    the `:U` after `-v ./build/docs/chunk:/output`. The `:U` option is needed for rootless
