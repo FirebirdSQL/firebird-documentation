@@ -119,7 +119,8 @@ How to generate chunked output
     resource-base-uri=../../../ \
     --resources:/output \
     -- \
-    "-xsl:/input/custom.xsl"      
+    "-xsl:/input/custom.xsl"
+   ```
    
 5. Same but PowerShell syntax on Windows; paths based on my setup
 
